@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvFileSource;
 
-public class FonctionTest {
+public class FonctionTest{
   @Test
   @Tag("smoke")
   public void shouldinsertTrue(){
@@ -26,7 +26,7 @@ public class FonctionTest {
     }
   }  
   @ParameterizedTest // pour utiliser les jeux de donnes 
-  @CsvFileSource(resources = "/data/data.csv",numLinesToSkip = 1)
+  @CsvFileSource(resources = "./resource/jdd.csv",numLinesToSkip = 1)
   @Tags({@Tag("regression"),@Tag("e2e")})
   public void jdd_test(int x,int y, String resultat){
     Operationarethmetique oa =new Operationarethmetique(x,y);
